@@ -1,7 +1,7 @@
 # Nur Satılmış
 
-Computer Engineering student. I work on Android apps, machine learning and Linux
-servers — usually not as three separate things.
+Computer Engineering student. I work on Android apps, machine learning, speech and
+language, and Linux servers — usually not as four separate things.
 
 **Open to:** a **long-term internship** for the spring semester of the 2026–2027
 academic year (one full spring term). 
@@ -9,6 +9,16 @@ academic year (one full spring term).
 ---
 
 ## Featured projects
+
+**[Disleksi Okuma Analizi](https://github.com/noura-st/disleksi-okuma-analizi)** · Python · Flutter
+A child with dyslexia reads a sentence aloud; the system transcribes it, aligns the
+transcript against the expected text, classifies the reading error and recommends an
+exercise. I compared five speech-to-text engines on 466 recordings to pick the
+backbone — Whisper-medium won on character error rate (0.152), which is the metric
+that matters when you are classifying letter-level mistakes. Error detection is
+Levenshtein alignment rather than a trained classifier, so the output is a sentence
+a parent can act on, not a probability.
+`Whisper` · `Google STT` · `wav2vec2` · `FastAPI` · `Flutter` · Turkish NLP
 
 **[Pondora](https://github.com/noura-st/pondora)** · Android · Kotlin
 An app for practising social-anxiety exposure. The user completes a graded daily
@@ -23,6 +33,13 @@ accuracy was missing 69% of melanomas — on imbalanced data, accuracy is the wr
 metric.
 `TensorFlow/Keras` · `scikit-learn` · `Flask` · imbalanced data · ROC/AUC
 
+**[LLM Verification](https://github.com/noura-st/llm-verification)** · Python
+Six AI experiments on one question: when a language model writes the algorithm, how
+do you know it is right? Dynamic A\*, weighted CSP, alpha-beta, first-order logic,
+STRIPS planning and POMDP — each with the broken implementation, the fix, and the
+measurement. Every table regenerates from the code.
+`A*` · `CSP` · `minimax` · `FOL` · `POMDP`
+
 **[Film & Kitap Öneri Sistemi](https://github.com/noura-st/Film-Kitap-Oneri-Sistemi)** · C#
 Windows Forms over SQL Server; recommends films and books from your own ratings.
 I reopened it a year later, found the passwords were stored in plain text and the
@@ -32,7 +49,8 @@ transactional saves, 13 tests.
 **[NourArt](https://github.com/noura-st/NourArt)** · HTML/CSS
 A Turkish art-learning site: landing page, course catalogue, a step-by-step drawing
 tutorial, login and register screens. Zero JavaScript — the auto-scrolling slider,
-the dropdown and the hover effects are pure CSS.
+the dropdown and the hover effects are pure CSS. A later version put the registration
+form on PHP and MySQL.
 
 ---
 
@@ -52,6 +70,7 @@ difference between "it works on my machine" and "it works on the server".
 |---|---|
 | Mobile | Kotlin, Android SDK, Jetpack (Navigation, Room, Lifecycle), Retrofit |
 | Data / ML | Python, pandas, scikit-learn, TensorFlow/Keras, matplotlib |
+| Speech / NLP | Whisper, Google STT, wav2vec2, Levenshtein alignment, Turkish text |
 | Systems | Linux, Docker, nginx, Jenkins, Portainer, Git |
 | Other | C#, .NET Framework, SQL Server, HTML/CSS |
 
