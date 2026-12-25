@@ -37,6 +37,17 @@ group so one conversation never lands on both sides, and running port and featur
 ablations to see what actually carries signal.
 `PyTorch` · `1D-CNN` · `CIC-Darknet2020` · data leakage · ablation
 
+**[KalkanFW](https://github.com/noura-st/KalkanFW)** · OPNsense · Python
+A feasibility study for turning an old x86/mini PC into a three-zone firewall
+(WAN/LAN/DMZ), built as a 1 vCPU / 1 GB OPNsense 26.7 VM. Rules cover DNAT, a
+DMZ→LAN block, management only from the LAN and connection-rate limits; 7/7 security
+tests passed and a 1-hour iperf3 run with four parallel flows did not crash it (max
+343 pf states, ~159 Mbit/s on a single stream). A test caught a real rule gap - a
+DMZ→WAN web rule with target "any" also opened DMZ→LAN:80 - and the report keeps the
+before/after. Under saturation the logs show bufferbloat without AQM (RTT up to 50 s,
+72k retransmits), so the recommendation is fq_codel and 2 cores / 2 GB for production.
+`OPNsense` · `FreeBSD` · `pf` · `WAN/LAN/DMZ` · `iperf3` · `nmap` · `Kali`
+
 **[Karbon Ayak İzi Dashboard](https://github.com/noura-st/karbon-dashboard)** · Python
 A carbon-footprint web application that refuses to give one number. Every result
 carries its formula, the source of the emission factor and a range derived from the
@@ -100,9 +111,9 @@ between "it works on my machine" and "it works on the server".
 | Speech / NLP | Whisper, Google STT, wav2vec2, Levenshtein alignment, Turkish text |
 | Web / Backend | FastAPI, Flask, PHP, HTML/CSS, MySQL, PostgreSQL, SQL Server |
 | Mobile | Kotlin, Android SDK, Jetpack (Navigation, Room, Lifecycle), Retrofit |
-| Systems | Linux, Docker, docker-compose, nginx, Jenkins, Portainer, Zabbix, Grafana, Git |
+| Systems | Linux, OPNsense, pf, Docker, docker-compose, nginx, Jenkins, Portainer, Zabbix, Grafana, Git |
 
-Interested in: applied AI, computer vision, Linux systems administration, backend.
+Interested in: applied AI, computer vision, Linux systems administration, network security, backend.
 
 ---
 
